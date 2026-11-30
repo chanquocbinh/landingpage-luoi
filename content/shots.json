@@ -1,0 +1,86 @@
+{
+  "generated": "2026-11-30",
+  "commit": "136a406",
+  "shots": {
+    "ios-bill": {
+      "scene": "url:daybook://bill/history",
+      "device": "iphone",
+      "width": 603,
+      "height": 1311,
+      "light": "/shots/ios-bill-light.webp",
+      "dark": "/shots/ios-bill-dark.webp"
+    },
+    "ios-calendar": {
+      "scene": "calendar",
+      "device": "iphone",
+      "width": 603,
+      "height": 1311,
+      "light": "/shots/ios-calendar-light.webp",
+      "dark": "/shots/ios-calendar-dark.webp"
+    },
+    "ios-edit": {
+      "scene": "tool:edit",
+      "device": "iphone",
+      "width": 603,
+      "height": 1311,
+      "light": "/shots/ios-edit-light.webp",
+      "dark": "/shots/ios-edit-dark.webp"
+    },
+    "ios-food": {
+      "scene": "tool:food",
+      "device": "iphone",
+      "width": 603,
+      "height": 1311,
+      "light": "/shots/ios-food-light.webp",
+      "dark": "/shots/ios-food-dark.webp"
+    },
+    "ios-meeting": {
+      "scene": "tool:meeting",
+      "device": "iphone",
+      "width": 603,
+      "height": 1311,
+      "light": "/shots/ios-meeting-light.webp",
+      "dark": "/shots/ios-meeting-dark.webp"
+    },
+    "ios-qr": {
+      "scene": "tool:qr",
+      "device": "iphone",
+      "width": 603,
+      "height": 1311,
+      "light": "/shots/ios-qr-light.webp",
+      "dark": "/shots/ios-qr-dark.webp"
+    },
+    "ios-today": {
+      "scene": "today",
+      "device": "iphone",
+      "width": 603,
+      "height": 1311,
+      "light": "/shots/ios-today-light.webp",
+      "dark": "/shots/ios-today-dark.webp"
+    },
+    "mac-accounts": {
+      "scene": "tool:accounts",
+      "device": "mac",
+      "width": 1760,
+      "height": 1100,
+      "light": "/shots/mac-accounts-light.webp",
+      "dark": "/shots/mac-accounts-dark.webp"
+    },
+    "mac-cleaner": {
+      "scene": "tool:cleaner",
+      "device": "mac",
+      "width": 1760,
+      "height": 1100,
+      "light": "/shots/mac-cleaner-light.webp",
+      "dark": "/shots/mac-cleaner-dark.webp"
+    },
+    "mac-today": {
+      "scene": "today",
+      "device": "mac",
+      "width": 1760,
+      "height": 1100,
+      "light": "/shots/mac-today-light.webp",
+      "dark": "/shots/mac-today-dark.webp"
+    }
+  }
+}
