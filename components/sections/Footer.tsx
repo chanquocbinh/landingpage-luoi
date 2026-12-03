@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { site } from "@/content/site";
 
 export function Footer() {
@@ -11,11 +12,13 @@ export function Footer() {
         </span>
         <nav aria-label="Chân trang">
           {site.nav.map((l) => (
-            <a key={l.href} href={l.href}>
+            <Link key={l.href} href={`/${l.href}`}>
               {l.label}
-            </a>
+            </Link>
           ))}
-          <a href="#cau-hoi">Câu hỏi</a>
+          <Link href="/#cau-hoi">Câu hỏi</Link>
+          <Link href="/support">Hỗ trợ</Link>
+          <Link href="/privacy">Quyền riêng tư</Link>
         </nav>
         <span>© 2026 Lười</span>
       </div>

@@ -2418,3 +2418,18 @@ body {
   height: auto;
 }
 .shotcrop__pic img { transform: translateY(var(--shift, 0)); }
+
+/* ───────────────────────── Trang văn bản (/privacy, /support) ───────────────────────── */
+.legal-top { padding: 20px 0; }
+.legal-top__row { display: flex; align-items: center; justify-content: space-between; }
+.legal-top__lang { color: var(--accent); font-weight: 600; font-size: 15px; }
+.legal { max-width: 760px; padding-bottom: 64px; }
+.legal__doc { padding: 24px 0 48px; }
+.legal__doc + .legal__doc { border-top: 1px solid var(--line); }
+.legal h1 { font-family: var(--f-serif); font-weight: 700; font-size: clamp(34px, 6vw, 48px); line-height: 1.1; color: var(--ink); }
+.legal__meta { margin-top: 10px; color: var(--muted); font-size: 14px; }
+.legal__lead { margin-top: 20px; font-size: 18px; line-height: 1.6; color: var(--ink); }
+.legal h2 { margin-top: 36px; font-size: 20px; font-weight: 700; color: var(--ink); }
+.legal p, .legal li { margin-top: 12px; font-size: 16px; line-height: 1.65; color: var(--muted); }
+.legal ul { padding-left: 20px; list-style: disc; }
+.legal a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
